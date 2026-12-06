@@ -16,9 +16,7 @@ export function renderAppLayout() {
                         </label>
                     </div>
 
-                    <div class="flex-1">
-                        <h1 class="text-lg font-semibold">Dashboard</h1>
-                    </div>
+                    <div class="flex-1"></div>
 
                     <div class="flex-none">
                         <button
@@ -31,8 +29,7 @@ export function renderAppLayout() {
                     </div>
                 </header>
 
-                <main class="p-4 lg:p-6">
-                    <p>Welcome to TaskFlow!</p>
+                <main id="page-outlet" class="p-4 lg:p-6">
                 </main>
             </div>
 
@@ -52,19 +49,13 @@ export function renderAppLayout() {
                     <nav class="px-4" aria-label="Main navigation">
                         <ul class="menu w-full">
                             <li>
-                                <button type="button" class="active">
-                                    Dashboard
-                                </button>
+                                <a href="/dashboard" data-link>Dashboard</a>
                             </li>
                             <li>
-                                <button type="button">
-                                    All Tasks
-                                </button>
+                                <a href="/tasks" data-link>All Tasks</a>
                             </li>
                             <li>
-                                <button type="button">
-                                    Categories
-                                </button>
+                                <a href="/categories" data-link>Categories</a>
                             </li>
                         </ul>
                     </nav>
@@ -72,7 +63,7 @@ export function renderAppLayout() {
                     <div class="mt-auto p-4">
                         <ul class="menu w-full">
                             <li>
-                                <button type="button">Settings</button>
+                                <a href="/settings" data-link>Settings</a>
                             </li>
                         </ul>
                     </div>
