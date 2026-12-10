@@ -1,4 +1,3 @@
-
 import { createIcons, Menu, Sun } from 'lucide';
 import { renderAppLayout } from './layouts/app-layout.js';
 import { DashboardPage } from './pages/dashboard-page.js';

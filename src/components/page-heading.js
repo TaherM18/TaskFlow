@@ -1,4 +1,3 @@
-
 export function PageHeading({ title, description }) {
     return `
         <div class="mb-6">

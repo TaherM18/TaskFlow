@@ -1,4 +1,3 @@
-
 import { PageHeading } from '../components/page-heading.js';
 
 export function DashboardPage() {
